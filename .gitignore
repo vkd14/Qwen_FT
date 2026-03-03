@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Model weights (large files)
+models/
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+
+# Training artifacts
+checkpoints/
+wandb/
+runs/
+*.log
+
+# Results (track selectively)
+results/*.json
+!results/.gitkeep
+
+# Data (track configs, not data files)
+data/*.jsonl
+data/*.json
+data/*.parquet
+!data/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLX adapters
+adapters/
